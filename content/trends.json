@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "issues": [
+    {
+      "version": "v2026.12.06",
+      "date": "2026年12月6日",
+      "headline": "GEヘルスケア社の新型CT「Revolution Altitude」、米Carestream社のベッドサイド用X線装置「Fusion Mobile RF System」、キヤノンのフォトンカウンティングCT「Ultimion」——RSNA2026で新製品発表続く。",
+      "items": [
+        {
+          "title": "GEヘルスケア社、新型CT「Revolution Altitude」と[[glossary:photon-counting-ct|フォトンカウンティングCT]]「Photonova Spectra」をRSNA2026で発表",
+          "category": "装置・技術",
+          "source": "https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-expands-ct-portfolio-with-new-imaging-systems-and-ai-enabled-workflow-advancements-",
+          "lead": "GEヘルスケア社は2026年11月24日、新しいCTプラットフォーム「Revolution Altitude」と、フォトンカウンティングCT「Photonova Spectra」をRSNA2026(米国シカゴ、11月29日〜12月3日)に向けて発表した。両機種とも、画質を保ちながら被ばく線量を抑える技術を前面に押し出している。",
+          "body": "Revolution Altitudeは新型の検出器「Lumia」と管球技術を組み合わせ、電子ノイズを最大30%低減するという。同社の[[glossary:deep-learning-reconstruction|深層学習再構成]]技術「TrueFidelity DL」と併用した場合、従来の再構成法であるFBP(フィルタ逆投影法)と同等画質で比較して最大76%の被ばく低減が見込めると説明している。この数値はファントムを使った画質評価に基づくもので、実際の臨床での低減率は検査目的や患者の体格、施設の運用によって異なるとしている。Photonova Spectraは光子一つひとつを検出するフォトンカウンティング検出器を用い、全検査でX線光子を8段階のエネルギー帯(ビン)に分けたスペクトルデータを取得できるとしている。",
+          "briefing": [
+            "Revolution Altitudeは米国では[[glossary:fda-510k|510(k)]]審査中で、[[glossary:ce-mark|CEマーク]]は取得済み。米国内ではまだ販売されていない",
+            "被ばく低減「最大76%」はファントムによる画質評価の数値で、実際の臨床での低減率は条件により異なる",
+            "Photonova Spectraは米国510(k)・CEマークともに取得済み",
+            "操作画面を一新した新UI「CT ONE」も発表。簡易設定モードで操作のクリック数を最大75%減らすという(メーカー社内データ)"
+          ],
+          "explanation": "新しいCT機種の発表では「被ばくを何%減らせる」という数値が目立つが、多くはファントムでの評価値であり、実際の患者でそのまま再現されるとは限らない。配属先に新機種が入ったときは、こうした数値が何と比較し、どんな条件で測定されたものかを確認する姿勢が大切になる。"
+        },
+        {
+          "title": "米Carestream社、ベッドサイドでX線撮影と透視を1台で行える可搬型装置「Fusion Mobile RF System」が米FDA認可",
+          "category": "装置・技術",
+          "source": "https://www.appliedradiology.com/news/fda-clears-carestream-s-fusion-mobile-rf-system-for-bedside-x-ray-and-fluoroscopy",
+          "lead": "米Carestream Health社は2026年11月29日、病棟のベッドサイドで単純X線撮影と透視(フルオロスコピー)の両方を行える可搬型装置「Fusion Mobile RF System」について、米FDAの[[glossary:fda-510k|510(k)]]認可を取得したと発表した。",
+          "body": "病棟での日常的なX線撮影に加え、選択された処置ではベッドサイドでの透視にも対応するという。集中治療室(ICU)などの重症患者を[[glossary:ivr|IVR]](画像下治療)室まで搬送せずに処置を行えるようにすることで、搬送に伴うリスクや時間の負担を減らすことを狙いとしている。RSNA2026(シカゴ)の会場でも実機が紹介された。",
+          "briefing": [
+            "単純X線撮影と透視を1台でこなす、病棟常駐を想定した可搬型装置",
+            "重症患者をIVR室へ搬送せずに処置できる場面を想定している",
+            "510(k)認可は取得済みだが、米国内ではまだ商業的に入手できない",
+            "対応する「選択された処置」の具体的な範囲は発表資料に明示されていない"
+          ],
+          "explanation": "病棟常駐の可搬型装置に透視機能が加わると、搬送が難しい重症患者への対応の選択肢が増える可能性がある。一方で米国内はまだ未発売で適応範囲も非公開のため、現段階では「IVR室の代替になる」とまでは読めない。"
+        },
+        {
+          "title": "キヤノン、フォトンカウンティングCT「Ultimion」をRSNA2026で海外初展示——米Penn Medicineとの共同研究も紹介",
+          "category": "装置・技術",
+          "source": "https://global.canon/ja/news/2026/20261125.html",
+          "lead": "キヤノン株式会社は2026年11月25日、[[glossary:photon-counting-ct|フォトンカウンティングCT]]「Ultimion」をRSNA2026(2026年11月29日〜12月3日、米国シカゴ)で海外初展示すると発表した。2026年4月の国内発表以降、海外の展示会で紹介されるのは今回が初めてという。",
+          "body": "Ultimionは個々のX線光子を検出するフォトンカウンティング検出器を採用し、1回の撮影で高分解能画像と[[glossary:spectral-ct|スペクトル]]画像を低い被ばく線量で同時に得られるとしている。米ペンシルベニア大学系列の医療グループPenn Medicineとは研究設計や撮像プロトコル開発などで長年共同研究を進めており、2026年5月にUltimionを設置、米国の臨床環境での評価は今回が初めてという。現時点で米FDAの承認は未取得で、幅広い臨床領域での有用性評価とエビデンス創出を進めている段階としている。",
+          "briefing": [
+            "個々のX線光子を検出するフォトンカウンティング検出器を搭載",
+            "AIを使った自動化技術「INSTINX」でワークフローの簡便化を狙う(AIは設計段階での活用で、本機に自己学習機能はないとメーカーは明記)",
+            "米FDA承認は未取得。Penn Medicineとの共同研究で臨床評価とエビデンス創出を進めている段階",
+            "冠動脈の重度石灰化やステント留置後の評価など、従来のCTで判断が難しい症例への活用が期待されている"
+          ],
+          "explanation": "国内で承認済みの機種が海外の主要学会で評価を広げていく過程は、新しい画像診断技術が臨床に根付くまでの一般的な道筋。「FDA承認済み」と「承認取得に向けてエビデンスを集めている段階」の違いを区別して読む習慣をつけておきたい。"
+        }
+      ]
+    },
     {
       "version": "v2026.12.05",
       "date": "2026年12月5日",
