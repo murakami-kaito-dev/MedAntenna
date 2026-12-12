@@ -3,6 +3,22 @@
 > 配信(号の発行・シェル変更のデプロイ)を記録する。書式は release-log スキルに従う。
 > ※ このファイルは意図的に `.claude/` の外に置く(無人実行の承認プロンプト事故対策)。
 
+## v2026.12.13 — 第109号（定期更新・自動配信）
+
+- 2026-12-13 06:00 JST 定期更新で配信(push済み=自動デプロイ、コミットdcc3989)。記事3本
+  (米GE HealthCareが、RSNA2026でフォトンカウンティングCT「Photonova Spectra」を発表
+  (米FDA 510(k)承認・欧州CEマーク取得済み、画質・性能の具体的データは未公表、国内投入時期未定)。
+  インドのAI医療機器企業Qure.aiが、胸部CT向けAI「qCT Lung」(肺結節4〜30mmの検出・性状評価)と
+  「qCT CAC」(冠動脈石灰化スコア算出)が米FDA 510(k)承認を取得したと発表(RSNA2026で紹介、
+  企業発表のプレスリリースで性能データは未公表)。RSNAが「膝MRI異常検出AIチャレンジ」の結果を
+  発表(世界7,400人・6,299チーム参加でRSNA史上最大規模、5,000件超の膝MRI画像+放射線科レポート
+  の文章を学習に使用、あくまで研究目的のコンペで臨床導入ではない)。)
+  headline: GE HealthCareがフォトンカウンティングCT「Photonova Spectra」で米FDA 510(k)承認・
+  欧州CEマーク取得を発表、画像診断AI企業Qure.aiの胸部CT向けAI2製品が米FDA 510(k)承認、RSNAが
+  膝MRI異常検出AIチャレンジの結果を発表(過去最大7,400人参加)。
+  新規の用語辞典追加: なし(既存用語[[glossary:photon-counting-ct]]・[[glossary:fda-510k]]・
+  [[glossary:ce-mark]]・[[glossary:cad]]・[[glossary:cac-score]]・[[glossary:opportunistic-imaging]]を使用)。
+
 ## v2026.12.12 — 第108号（定期更新・自動配信）
 
 - 2026-12-12 06:00 JST 定期更新で配信(push済み=自動デプロイ、コミット522358c)。記事3本
