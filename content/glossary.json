@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "terms": [
+    {
+      "slug": "mibg-scintigraphy",
+      "term": "MIBGシンチグラフィ",
+      "reading": "えむあいびーじーしんちぐらふぃ",
+      "category": "撮像・検査",
+      "definition": "ノルエピネフリンに似た構造を持つ放射性医薬品(123I-MIBGなど)を体内に投与し、交感神経系の腫瘍や心臓の交感神経機能を画像化する核医学検査です。神経芽腫や褐色細胞腫の診断、心臓核医学検査(MIBG心筋シンチグラフィ)などに用いられます。標準的には[[glossary:spect|SPECT]]で撮像します。",
+      "context": "核医学検査を担当する技師の実務や試験で登場する検査法です。近年はPET化した代替薬剤の研究も進んでいます。",
+      "related": ["spect", "radiopharmaceutical"]
+    },
     {
       "slug": "gleason-score",
       "term": "グリソンスコア(Gleason分類)",
