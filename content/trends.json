@@ -1,6 +1,41 @@
 {
-  "updated": "2026年12月18日",
+  "updated": "2026年12月19日",
   "issues": [
+    {
+      "version": "v2026.12.19",
+      "date": "2026年12月19日",
+      "headline": "胸部X線からAIで骨粗鬆症リスクを検出する研究がRSNA2026で報告、印Qure.ai社の胸部CT向けAI「qCT Lung」「qCT CAC」が米FDA 510(k)を取得——装置・技術1本・研究・学会1本。",
+      "items": [
+        {
+          "title": "胸部X線からAIで骨粗鬆症リスクを検出——7カ国・5,873枚の画像でAUC0.819、RSNA2026で発表",
+          "category": "研究・学会",
+          "source": "https://www.auntminnie.com/resources/conference/rsna/2026/digital-xray-preview/article/16425513/chest-xray-ai-detects-osteoporosis-across-seven-countries",
+          "lead": "医療専門メディアAuntMinnieは、日常診療で撮影される胸部X線写真から[[glossary:osteoporosis|骨粗鬆症]]のリスクを[[glossary:opportunistic-imaging|機会的]]に検出するAIソフトウェア「PROS CXR: OSTEO」(開発: Promedius社)の性能を検証した研究を、RSNA2026(12月1日のセッション)に合わせて報じた。",
+          "body": "7カ国・5,495人の患者から得た5,873枚の胸部X線画像を対象に、骨密度測定装置([[glossary:dxa|DXA]])による判定を基準に性能を評価したところ、統合[[glossary:auc|AUC]]は0.819、骨粗鬆症の感度は87%だった。国・地域別のAUCは0.702〜0.866とばらつきがあり、AIが「骨粗鬆症ではない」と判定した場合に実際にそうである確率(陰性的中率)は94%だったという。開発元は、DXAを受けていない患者を拾い上げる目的のツールと位置づけている。",
+          "briefing": [
+            "対象は7カ国・5,495人・胸部X線画像5,873枚",
+            "DXAとの比較で統合AUC0.819、骨粗鬆症の感度87%",
+            "国・地域別のAUCは0.702〜0.866とばらつきがあった",
+            "DXAを受けていない患者を拾い上げる「機会的検出」を想定したツール"
+          ],
+          "explanation": "胸部X線は技師が最も多く撮影する検査のひとつで、その画像を骨密度スクリーニングにも使う「機会的画像診断」の考え方は今後さらに広がるとみられる。ただし今回はRSNA2026での発表段階の情報であり、査読済み論文としての公表や国内での薬事承認状況は今回の報道からは確認できていない。国・地域によって精度にばらつきがある点にも注意したい。"
+        },
+        {
+          "title": "印Qure.ai社、胸部CT向けAI「qCT Lung」「qCT CAC」が米FDA 510(k)取得——肺結節評価と冠動脈石灰化スコアに対応",
+          "category": "装置・技術",
+          "source": "https://www.biospace.com/press-releases/qure-ai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care",
+          "lead": "インドのQure.ai社は2026年11月30日、胸部CT画像を解析するAIソフトウェア「qCT Lung」と「qCT CAC」が、それぞれ米FDAの[[glossary:fda-510k|510(k)]]を取得したと発表した。",
+          "body": "qCT Lungは4〜30mmの肺結節を検出し、性状(スピキュラ・石灰化など)や体積・径を評価する[[glossary:cad|CADe/CADx]]ソフトウェアで、計10種類の所見に対応するという。qCT CACは心臓専用CTだけでなく通常の胸部CTからも[[glossary:cac-score|冠動脈石灰化スコア]]を算出し、患者を4段階のリスク群に分類する。同社はこれで米FDA届出済みの所見数が40を超え、米国内250以上の施設への導入を進めているとしている。",
+          "briefing": [
+            "qCT Lung: 4〜30mmの肺結節を検出・性状評価(CADe/CADx)、計10所見に対応",
+            "qCT CAC: 心臓CTだけでなく通常の胸部CTからも冠動脈石灰化スコアを算出",
+            "2026年11月30日発表。米FDA届出済みの所見数は累計40超とする",
+            "保険請求(CPT 0721T/0722T、HCPCS G0680)は別途の算定要件に従うとされる"
+          ],
+          "explanation": "胸部CTは肺がん検診や救急領域で技師が日常的に扱う検査で、1回の撮影から肺結節に加え心血管リスクまで評価する「ついで診断」AIは今後の読影ワークフローに影響しうる。ただし本発表はメーカー公式のプレスリリースに基づくもので、国内での薬事承認状況や臨床現場での精度検証は今回の発表からは確認できていない。"
+        }
+      ]
+    },
     {
       "version": "v2026.12.18",
       "date": "2026年12月18日",

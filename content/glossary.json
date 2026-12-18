@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "terms": [
     {
       "slug": "mip",
@@ -21,7 +21,10 @@
       "category": "撮像・検査",
       "definition": "ノルエピネフリンに似た構造を持つ放射性医薬品(123I-MIBGなど)を体内に投与し、交感神経系の腫瘍や心臓の交感神経機能を画像化する核医学検査です。神経芽腫や褐色細胞腫の診断、心臓核医学検査(MIBG心筋シンチグラフィ)などに用いられます。標準的には[[glossary:spect|SPECT]]で撮像します。",
       "context": "核医学検査を担当する技師の実務や試験で登場する検査法です。近年はPET化した代替薬剤の研究も進んでいます。",
-      "related": ["spect", "radiopharmaceutical"]
+      "related": [
+        "spect",
+        "radiopharmaceutical"
+      ]
     },
     {
       "slug": "gleason-score",
@@ -2574,6 +2577,18 @@
       "related": [
         "catheter-ablation",
         "ivr"
+      ]
+    },
+    {
+      "slug": "osteoporosis",
+      "term": "骨粗鬆症",
+      "reading": "こつそしょうしょう",
+      "category": "臨床",
+      "definition": "骨の量(骨密度)が減り、骨がもろくなって骨折しやすくなる状態です。加齢や閉経後のホルモン変化などが主な原因で、背骨や股関節の骨折は寝たきりにつながることもあります。診断にはDXAによる骨密度測定が広く使われます。",
+      "context": "胸部X線やCTなど本来は別の目的で撮った画像から骨密度低下のリスクを拾い上げる「機会的画像診断」の研究で、対象となる疾患としてしばしば登場します。",
+      "related": [
+        "dxa",
+        "opportunistic-imaging"
       ]
     }
   ]
